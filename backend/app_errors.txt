@@ -1,0 +1,333 @@
+﻿
+> run_log.txt:60:2026-04-0
+5T15:43:57.157+05:30  
+WARN 38712 --- [  
+restartedMain] o.h.engine.
+jdbc.spi.SqlExceptionHelpe
+r   : SQL Error: 1045, 
+SQLState: 28000
+> run_log.txt:61:2026-04-0
+5T15:43:57.157+05:30 
+ERROR 38712 --- [  
+restartedMain] o.h.engine.
+jdbc.spi.SqlExceptionHelpe
+r   : Access denied for 
+user 'root'@'localhost' 
+(using password: YES)
+  run_log.txt:62:2026-04-0
+5T15:43:57.159+05:30  
+WARN 38712 --- [  
+restartedMain] o.h.e.j.e.i
+.JdbcEnvironmentInitiator 
+    : HHH000342: Could 
+not obtain connection to 
+query metadata
+  run_log.txt:63:
+> run_log.txt:64:org.hiber
+nate.exception.GenericJDBC
+Exception: unable to 
+obtain isolated JDBC 
+connection [Access denied 
+for user 
+'root'@'localhost' (using 
+password: YES)] [n/a]
+> run_log.txt:65:	at org.h
+ibernate.exception.interna
+l.StandardSQLExceptionConv
+erter.convert(StandardSQLE
+xceptionConverter.java:63)
+ ~[hibernate-core-6.6.11.F
+inal.jar:6.6.11.Final]
+> run_log.txt:66:	at org.h
+ibernate.engine.jdbc.spi.S
+qlExceptionHelper.convert(
+SqlExceptionHelper.java:10
+8) ~[hibernate-core-6.6.11
+.Final.jar:6.6.11.Final]
+> run_log.txt:67:	at org.h
+ibernate.engine.jdbc.spi.S
+qlExceptionHelper.convert(
+SqlExceptionHelper.java:94
+) ~[hibernate-core-6.6.11.
+Final.jar:6.6.11.Final]
+  run_log.txt:68:	at org.h
+ibernate.resource.transact
+ion.backend.jdbc.internal.
+JdbcIsolationDelegate.dele
+gateWork(JdbcIsolationDele
+gate.java:116) ~[hibernate
+-core-6.6.11.Final.jar:6.6
+.11.Final]
+  run_log.txt:69:	at org.h
+ibernate.engine.jdbc.env.i
+nternal.JdbcEnvironmentIni
+tiator.getJdbcEnvironmentU
+singJdbcMetadata(JdbcEnvir
+onmentInitiator.java:320) 
+~[hibernate-core-6.6.11.Fi
+nal.jar:6.6.11.Final]
+> run_log.txt:107:Caused 
+by: 
+java.sql.SQLException: 
+Access denied for user 
+'root'@'localhost' (using 
+password: YES)
+> run_log.txt:108:	at com.
+mysql.cj.jdbc.exceptions.S
+QLError.createSQLException
+(SQLError.java:121) ~[mysq
+l-connector-j-9.1.0.jar:9.
+1.0]
+> run_log.txt:109:	at com.
+mysql.cj.jdbc.exceptions.S
+QLExceptionsMapping.transl
+ateException(SQLExceptions
+Mapping.java:114) ~[mysql-
+connector-j-9.1.0.jar:9.1.
+0]
+  run_log.txt:110:	at com.
+mysql.cj.jdbc.ConnectionIm
+pl.createNewIO(ConnectionI
+mpl.java:837) ~[mysql-conn
+ector-j-9.1.0.jar:9.1.0]
+  run_log.txt:111:	at com.
+mysql.cj.jdbc.ConnectionIm
+pl.<init>(ConnectionImpl.j
+ava:420) ~[mysql-connector
+-j-9.1.0.jar:9.1.0]
+> run_log.txt:137:2026-04-
+05T15:43:59.711+05:30  
+WARN 38712 --- [  
+restartedMain] o.h.engine.
+jdbc.spi.SqlExceptionHelpe
+r   : SQL Error: 1045, 
+SQLState: 28000
+> run_log.txt:138:2026-04-
+05T15:43:59.711+05:30 
+ERROR 38712 --- [  
+restartedMain] o.h.engine.
+jdbc.spi.SqlExceptionHelpe
+r   : Access denied for 
+user 'root'@'localhost' 
+(using password: YES)
+> run_log.txt:139:2026-04-
+05T15:43:59.711+05:30 
+ERROR 38712 --- [  
+restartedMain] j.LocalCont
+ainerEntityManagerFactoryB
+ean : Failed to 
+initialize JPA 
+EntityManagerFactory: 
+[PersistenceUnit: 
+default] Unable to build 
+Hibernate SessionFactory; 
+nested exception is org.hi
+bernate.exception.GenericJ
+DBCException: Unable to 
+open JDBC Connection for 
+DDL execution [Access 
+denied for user 
+'root'@'localhost' (using 
+password: YES)] [n/a]
+> run_log.txt:140:2026-04-
+05T15:43:59.711+05:30  
+WARN 38712 --- [  
+restartedMain] ConfigServl
+etWebServerApplicationCont
+ext : Exception 
+encountered during 
+context initialization - 
+cancelling refresh 
+attempt: org.springframewo
+rk.beans.factory.BeanCreat
+ionException: Error 
+creating bean with name 
+'entityManagerFactory' 
+defined in class path 
+resource [org/springframew
+ork/boot/autoconfigure/orm
+/jpa/HibernateJpaConfigura
+tion.class]: 
+[PersistenceUnit: 
+default] Unable to build 
+Hibernate SessionFactory; 
+nested exception is org.hi
+bernate.exception.GenericJ
+DBCException: Unable to 
+open JDBC Connection for 
+DDL execution [Access 
+denied for user 
+'root'@'localhost' (using 
+password: YES)] [n/a]
+  run_log.txt:141:2026-04-
+05T15:43:59.720+05:30  
+INFO 38712 --- [  
+restartedMain] o.apache.ca
+talina.core.StandardServic
+e   : Stopping service 
+[Tomcat]
+  run_log.txt:142:2026-04-
+05T15:43:59.736+05:30  
+INFO 38712 --- [  
+restartedMain] .s.b.a.l.Co
+nditionEvaluationReportLog
+ger : 
+> run_log.txt:144:Error 
+starting 
+ApplicationContext. To 
+display the condition 
+evaluation report re-run 
+your application with 
+'debug' enabled.
+> run_log.txt:145:2026-04-
+05T15:43:59.760+05:30 
+ERROR 38712 --- [  
+restartedMain] o.s.boot.Sp
+ringApplication           
+    : Application run 
+failed
+  run_log.txt:146:
+> run_log.txt:147:org.spri
+ngframework.beans.factory.
+BeanCreationException: 
+Error creating bean with 
+name 
+'entityManagerFactory' 
+defined in class path 
+resource [org/springframew
+ork/boot/autoconfigure/orm
+/jpa/HibernateJpaConfigura
+tion.class]: 
+[PersistenceUnit: 
+default] Unable to build 
+Hibernate SessionFactory; 
+nested exception is org.hi
+bernate.exception.GenericJ
+DBCException: Unable to 
+open JDBC Connection for 
+DDL execution [Access 
+denied for user 
+'root'@'localhost' (using 
+password: YES)] [n/a]
+  run_log.txt:148:	at org.
+springframework.beans.fact
+ory.support.AbstractAutowi
+reCapableBeanFactory.initi
+alizeBean(AbstractAutowire
+CapableBeanFactory.java:18
+12) ~[spring-beans-6.2.5.j
+ar:6.2.5]
+  run_log.txt:149:	at org.
+springframework.beans.fact
+ory.support.AbstractAutowi
+reCapableBeanFactory.doCre
+ateBean(AbstractAutowireCa
+pableBeanFactory.java:601)
+ ~[spring-beans-6.2.5.jar:
+6.2.5]
+> run_log.txt:167:Caused 
+by: jakarta.persistence.Pe
+rsistenceException: 
+[PersistenceUnit: 
+default] Unable to build 
+Hibernate SessionFactory; 
+nested exception is org.hi
+bernate.exception.GenericJ
+DBCException: Unable to 
+open JDBC Connection for 
+DDL execution [Access 
+denied for user 
+'root'@'localhost' (using 
+password: YES)] [n/a]
+  run_log.txt:168:	at org.
+springframework.orm.jpa.Ab
+stractEntityManagerFactory
+Bean.buildNativeEntityMana
+gerFactory(AbstractEntityM
+anagerFactoryBean.java:431
+) ~[spring-orm-6.2.5.jar:6
+.2.5]
+  run_log.txt:169:	at org.
+springframework.orm.jpa.Ab
+stractEntityManagerFactory
+Bean.afterPropertiesSet(Ab
+stractEntityManagerFactory
+Bean.java:400) ~[spring-or
+m-6.2.5.jar:6.2.5]
+> run_log.txt:174:Caused 
+by: org.hibernate.exceptio
+n.GenericJDBCException: 
+Unable to open JDBC 
+Connection for DDL 
+execution [Access denied 
+for user 
+'root'@'localhost' (using 
+password: YES)] [n/a]
+> run_log.txt:175:	at org.
+hibernate.exception.intern
+al.StandardSQLExceptionCon
+verter.convert(StandardSQL
+ExceptionConverter.java:63
+) ~[hibernate-core-6.6.11.
+Final.jar:6.6.11.Final]
+> run_log.txt:176:	at org.
+hibernate.engine.jdbc.spi.
+SqlExceptionHelper.convert
+(SqlExceptionHelper.java:1
+08) ~[hibernate-core-6.6.1
+1.Final.jar:6.6.11.Final]
+> run_log.txt:177:	at org.
+hibernate.engine.jdbc.spi.
+SqlExceptionHelper.convert
+(SqlExceptionHelper.java:9
+4) ~[hibernate-core-6.6.11
+.Final.jar:6.6.11.Final]
+  run_log.txt:178:	at org.
+hibernate.resource.transac
+tion.backend.jdbc.internal
+.DdlTransactionIsolatorNon
+JtaImpl.getIsolatedConnect
+ion(DdlTransactionIsolator
+NonJtaImpl.java:74) ~[hibe
+rnate-core-6.6.11.Final.ja
+r:6.6.11.Final]
+  run_log.txt:179:	at org.
+hibernate.resource.transac
+tion.backend.jdbc.internal
+.DdlTransactionIsolatorNon
+JtaImpl.getIsolatedConnect
+ion(DdlTransactionIsolator
+NonJtaImpl.java:39) ~[hibe
+rnate-core-6.6.11.Final.ja
+r:6.6.11.Final]
+> run_log.txt:201:Caused 
+by: 
+java.sql.SQLException: 
+Access denied for user 
+'root'@'localhost' (using 
+password: YES)
+> run_log.txt:202:	at com.
+mysql.cj.jdbc.exceptions.S
+QLError.createSQLException
+(SQLError.java:121) ~[mysq
+l-connector-j-9.1.0.jar:9.
+1.0]
+> run_log.txt:203:	at com.
+mysql.cj.jdbc.exceptions.S
+QLExceptionsMapping.transl
+ateException(SQLExceptions
+Mapping.java:114) ~[mysql-
+connector-j-9.1.0.jar:9.1.
+0]
+  run_log.txt:204:	at com.
+mysql.cj.jdbc.ConnectionIm
+pl.createNewIO(ConnectionI
+mpl.java:837) ~[mysql-conn
+ector-j-9.1.0.jar:9.1.0]
+  run_log.txt:205:	at com.
+mysql.cj.jdbc.ConnectionIm
+pl.<init>(ConnectionImpl.j
+ava:420) ~[mysql-connector
+-j-9.1.0.jar:9.1.0]
+
+

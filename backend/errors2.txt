@@ -1,0 +1,60 @@
+﻿
+  run_output.log:16: been 
+called:String) [    
+  run_output.log:17:], 
+RemoteException
+> run_output.log:18:    + 
+FullyQualifiedError 
+  run_output.log:19:   Id 
+: NativeCommandErr  
+  run_output.log:20:  or
+  
+run_output.log:93:[INFO] 
+Finished at: 
+2026-04-05T15:33:09+05:30
+  
+run_output.log:94:[INFO] -
+--------------------------
+--------------------------
+-------------------
+> 
+run_output.log:95:[ERROR] 
+Failed to execute goal org
+.apache.maven.plugins:mave
+n-compiler-plugin:3.13.0:c
+ompile (default-compile) 
+on project 
+campussphere-backend: 
+Fatal error compiling: jav
+a.lang.ExceptionInInitiali
+zerError: com.sun.tools.ja
+vac.code.TypeTag :: 
+UNKNOWN -> [Help 1]
+> 
+run_output.log:96:[ERROR] 
+> 
+run_output.log:97:[ERROR] 
+To see the full stack 
+trace of the errors, 
+re-run Maven with the -e 
+switch.
+> 
+run_output.log:98:[ERROR] 
+Re-run Maven using the -X 
+switch to enable full 
+debug logging.
+> 
+run_output.log:99:[ERROR] 
+> run_output.log:100:[ERRO
+R] For more information 
+about the errors and 
+possible solutions, 
+please read the following 
+articles:
+> run_output.log:101:[ERRO
+R] [Help 1] http://cwiki.a
+pache.org/confluence/displ
+ay/MAVEN/MojoExecutionExce
+ption
+
+

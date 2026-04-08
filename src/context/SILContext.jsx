@@ -1,5 +1,6 @@
-import { createContext, useContext, useState, useCallback } from 'react';
-import { silData as initialSILData, leaderboardData as initialLeaderboard } from '../data/mockData';
+import { createContext, useContext, useState, useCallback, useEffect } from 'react';
+import api from '../api';
+import { useAuth } from './AuthContext';
 
 const SILContext = createContext();
 
@@ -18,11 +19,12 @@ function getTier(points) {
 }
 
 export function SILProvider({ children }) {
-    const [silPoints, setSilPoints] = useState(initialSILData.totalPoints);
-    const [streak, setStreak] = useState(initialSILData.streak);
-    const [pointsHistory, setPointsHistory] = useState(initialSILData.history);
-    const [leaderboard, setLeaderboard] = useState(initialLeaderboard);
-    const [level, setLevel] = useState(Math.floor(initialSILData.totalPoints / 100) + 1);
+    const { isAuthenticated } = useAuth();
+    const [silPoints, setSilPoints] = useState(0);
+    const [streak, setStreak] = useState(0);
+    const [level, setLevel] = useState(1);
+    const [pointsHistory, setPointsHistory] = useState([]);
+    const [leaderboard, setLeaderboard] = useState([]);
     const [showLevelUp, setShowLevelUp] = useState(false);
     const [silConfig, setSilConfig] = useState({
         basePoints: 10,
@@ -32,41 +34,53 @@ export function SILProvider({ children }) {
         streakEnabled: true,
     });
 
-    const addPoints = useCallback((amount, activity) => {
-        let finalAmount = amount;
-        if (silConfig.streakEnabled && streak >= 3) {
-            finalAmount += silConfig.streakBonus;
+    // Fetch SIL data on auth
+    useEffect(() => {
+        if (!isAuthenticated) return;
+
+        api.get('/sil/points')
+            .then(data => {
+                setSilPoints(data.totalPoints);
+                setStreak(data.streak);
+                setLevel(data.level);
+            })
+            .catch(() => { });
+
+        api.get('/sil/history')
+            .then(data => setPointsHistory(data))
+            .catch(() => { });
+
+        api.get('/sil/leaderboard')
+            .then(data => setLeaderboard(data))
+            .catch(() => { });
+    }, [isAuthenticated]);
+
+    const addPoints = useCallback(async (amount, activity) => {
+        try {
+            const data = await api.post('/sil/add-points', { activity, points: amount });
+            setSilPoints(data.totalPoints);
+            setLevel(prev => {
+                const newLevel = data.level;
+                if (newLevel > prev) {
+                    setShowLevelUp(true);
+                    setTimeout(() => setShowLevelUp(false), 3000);
+                }
+                return newLevel;
+            });
+            setStreak(prev => prev + 1);
+            setPointsHistory(prev => [data.record, ...prev]);
+
+            // Refresh leaderboard
+            const lb = await api.get('/sil/leaderboard');
+            setLeaderboard(lb);
+        } catch (err) {
+            console.error('Failed to add points:', err);
         }
-
-        setSilPoints(prev => {
-            const newTotal = prev + finalAmount;
-            const newLevel = Math.floor(newTotal / 100) + 1;
-            if (newLevel > level) {
-                setLevel(newLevel);
-                setShowLevelUp(true);
-                setTimeout(() => setShowLevelUp(false), 3000);
-            }
-            return newTotal;
-        });
-
-        setStreak(prev => prev + 1);
-
-        setPointsHistory(prev => [
-            { id: Date.now(), activity, points: finalAmount, date: new Date().toLocaleDateString(), type: 'earn' },
-            ...prev,
-        ]);
-
-        setLeaderboard(prev => {
-            const updated = prev.map(entry =>
-                entry.id === 1 ? { ...entry, points: entry.points + finalAmount } : entry
-            );
-            return updated.sort((a, b) => b.points - a.points).map((e, i) => ({ ...e, rank: i + 1 }));
-        });
-    }, [streak, level, silConfig]);
+    }, []);
 
     const tier = getTier(silPoints);
-    const xpProgress = (silPoints % 100);
-    const nextLevelPoints = (level) * 100;
+    const xpProgress = silPoints % 100;
+    const nextLevelPoints = level * 100;
 
     return (
         <SILContext.Provider

@@ -1,0 +1,7 @@
+Timestamp,Action,Name,Email,Role,Department
+"7/4/2026, 10:45:57 pm","Register","k","k@gmail.com","student","Computer Science"
+"7/4/2026, 10:46:16 pm","Login","k","k@gmail.com","student","Computer Science"
+"8/4/2026, 7:40:34 am","Login","k","k@gmail.com","student","Computer Science"
+"8/4/2026, 7:57:09 am","Login (Offline)","k","k@gmail.com","student","Computer Science"
+"8/4/2026, 7:59:24 am","Login (Offline)","k","k@gmail.com","student","Computer Science"
+"8/4/2026, 8:00:48 am","Hub Enrollment","k","k@gmail.com","student","Activity: Global Creative Nexus | Venue: Media Studio - 4th Floor"

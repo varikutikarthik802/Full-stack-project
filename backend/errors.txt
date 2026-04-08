@@ -1,0 +1,1823 @@
+﻿
+build.log:17:    + 
+FullyQualifiedError 
+build.log:78:[ERROR] 
+COMPILATION ERROR : 
+build.log:80:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/config/DataSeeder.java
+:[44,13] cannot find 
+symbol
+build.log:83:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/config/DataSeeder.java
+:[48,9] cannot find symbol
+build.log:86:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/config/DataSeeder.java
+:[54,46] cannot find 
+symbol
+build.log:89:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/config/DataSeeder.java
+:[58,46] cannot find 
+symbol
+build.log:92:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/config/DataSeeder.java
+:[82,46] cannot find 
+symbol
+build.log:95:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/config/DataSeeder.java
+:[86,47] cannot find 
+symbol
+build.log:98:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/config/DataSeeder.java
+:[87,30] cannot find 
+symbol
+build.log:101:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/config/DataSeeder.java
+:[91,9] cannot find symbol
+build.log:104:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/config/DataSeeder.java
+:[108,47] cannot find 
+symbol
+build.log:107:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/config/DataSeeder.java
+:[109,34] cannot find 
+symbol
+build.log:110:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/config/DataSeeder.java
+:[115,9] cannot find 
+symbol
+build.log:113:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/config/DataSeeder.java
+:[119,21] cannot find 
+symbol
+build.log:116:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/config/DataSeeder.java
+:[120,21] cannot find 
+symbol
+build.log:119:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/config/DataSeeder.java
+:[121,21] cannot find 
+symbol
+build.log:122:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/config/DataSeeder.java
+:[122,21] cannot find 
+symbol
+build.log:125:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/config/DataSeeder.java
+:[123,21] cannot find 
+symbol
+build.log:128:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/config/DataSeeder.java
+:[124,21] cannot find 
+symbol
+build.log:131:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/config/DataSeeder.java
+:[125,21] cannot find 
+symbol
+build.log:134:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/config/DataSeeder.java
+:[126,21] cannot find 
+symbol
+build.log:137:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/config/DataSeeder.java
+:[127,21] cannot find 
+symbol
+build.log:140:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/config/DataSeeder.java
+:[129,9] cannot find 
+symbol
+build.log:143:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/config/DataSeeder.java
+:[133,22] cannot find 
+symbol
+build.log:146:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/config/DataSeeder.java
+:[134,22] cannot find 
+symbol
+build.log:149:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/config/DataSeeder.java
+:[135,22] cannot find 
+symbol
+build.log:152:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/config/DataSeeder.java
+:[136,22] cannot find 
+symbol
+build.log:155:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/config/DataSeeder.java
+:[137,22] cannot find 
+symbol
+build.log:158:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/config/DataSeeder.java
+:[138,22] cannot find 
+symbol
+build.log:161:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/config/DataSeeder.java
+:[139,22] cannot find 
+symbol
+build.log:164:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/config/DataSeeder.java
+:[140,22] cannot find 
+symbol
+build.log:167:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/config/DataSeeder.java
+:[142,9] cannot find 
+symbol
+build.log:170:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/config/DataSeeder.java
+:[146,29] cannot find 
+symbol
+build.log:173:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/config/DataSeeder.java
+:[147,29] cannot find 
+symbol
+build.log:176:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/config/DataSeeder.java
+:[148,29] cannot find 
+symbol
+build.log:179:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/config/DataSeeder.java
+:[149,29] cannot find 
+symbol
+build.log:182:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/config/DataSeeder.java
+:[150,29] cannot find 
+symbol
+build.log:185:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/config/DataSeeder.java
+:[152,9] cannot find 
+symbol
+build.log:188:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/config/DataSeeder.java
+:[155,43] cannot find 
+symbol
+build.log:191:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/config/DataSeeder.java
+:[162,9] cannot find 
+symbol
+build.log:194:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/config/DataSeeder.java
+:[164,9] cannot find 
+symbol
+build.log:197:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/controller/AnalyticsCo
+ntroller.java:[35,9] 
+cannot find symbol
+build.log:200:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/controller/AnalyticsCo
+ntroller.java:[57,41] 
+cannot find symbol
+build.log:203:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/controller/AnalyticsCo
+ntroller.java:[64,53] 
+invalid method reference
+build.log:207:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/controller/AuthControl
+ler.java:[34,23] cannot 
+find symbol
+build.log:210:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/controller/AuthControl
+ler.java:[35,25] cannot 
+find symbol
+build.log:213:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/controller/AuthControl
+ler.java:[36,27] cannot 
+find symbol
+build.log:216:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/controller/AuthControl
+ler.java:[37,28] cannot 
+find symbol
+build.log:219:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/controller/AuthControl
+ler.java:[38,27] cannot 
+find symbol
+build.log:222:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/controller/AuthControl
+ler.java:[39,33] cannot 
+find symbol
+build.log:225:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/controller/AuthControl
+ler.java:[40,29] cannot 
+find symbol
+build.log:228:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/controller/AuthControl
+ler.java:[47,9] cannot 
+find symbol
+build.log:231:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/controller/AuthControl
+ler.java:[47,62] cannot 
+find symbol
+build.log:234:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/controller/AuthControl
+ler.java:[48,16] cannot 
+find symbol
+build.log:237:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/controller/AuthControl
+ler.java:[48,41] cannot 
+find symbol
+build.log:240:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/controller/AuthControl
+ler.java:[49,16] cannot 
+find symbol
+build.log:243:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/controller/AuthControl
+ler.java:[49,45] cannot 
+find symbol
+build.log:246:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/controller/AuthControl
+ler.java:[50,13] cannot 
+find symbol
+build.log:249:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/controller/AuthControl
+ler.java:[55,27] cannot 
+find symbol
+build.log:252:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/controller/AuthControl
+ler.java:[58,13] cannot 
+find symbol
+build.log:255:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/controller/AuthControl
+ler.java:[63,27] cannot 
+find symbol
+build.log:258:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/controller/AuthControl
+ler.java:[63,53] cannot 
+find symbol
+build.log:261:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/controller/AuthControl
+ler.java:[63,80] cannot 
+find symbol
+build.log:264:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/controller/AuthControl
+ler.java:[65,25] cannot 
+find symbol
+build.log:267:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/controller/AuthControl
+ler.java:[66,26] cannot 
+find symbol
+build.log:270:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/controller/AuthControl
+ler.java:[68,53] cannot 
+find symbol
+build.log:273:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/controller/AuthControl
+ler.java:[70,32] cannot 
+find symbol
+build.log:276:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/controller/AuthControl
+ler.java:[75,50] cannot 
+find symbol
+build.log:279:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/controller/AuthControl
+ler.java:[75,64] cannot 
+find symbol
+build.log:282:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/controller/AuthControl
+ler.java:[77,9] cannot 
+find symbol
+build.log:285:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/controller/AuthControl
+ler.java:[77,61] cannot 
+find symbol
+build.log:288:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/controller/AuthControl
+ler.java:[80,35] cannot 
+find symbol
+build.log:291:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/controller/AuthControl
+ler.java:[90,16] cannot 
+find symbol
+build.log:294:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/controller/AuthControl
+ler.java:[90,42] cannot 
+find symbol
+build.log:297:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/controller/AuthControl
+ler.java:[91,13] cannot 
+find symbol
+build.log:300:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/controller/AuthControl
+ler.java:[96,27] cannot 
+find symbol
+build.log:303:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/controller/AuthControl
+ler.java:[100,13] cannot 
+find symbol
+build.log:306:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/controller/AuthControl
+ler.java:[105,41] cannot 
+find symbol
+build.log:309:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/controller/AuthControl
+ler.java:[105,61] cannot 
+find symbol
+build.log:312:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/controller/AuthControl
+ler.java:[106,13] cannot 
+find symbol
+build.log:315:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/controller/AuthControl
+ler.java:[106,77] cannot 
+find symbol
+build.log:318:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/controller/AuthControl
+ler.java:[111,50] cannot 
+find symbol
+build.log:321:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/controller/AuthControl
+ler.java:[111,64] cannot 
+find symbol
+build.log:324:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/controller/AuthControl
+ler.java:[112,9] cannot 
+find symbol
+build.log:327:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/controller/AuthControl
+ler.java:[112,54] cannot 
+find symbol
+build.log:330:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/controller/AuthControl
+ler.java:[114,46] cannot 
+find symbol
+build.log:333:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/controller/AuthControl
+ler.java:[124,16] cannot 
+find symbol
+build.log:336:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/controller/AuthControl
+ler.java:[124,42] cannot 
+find symbol
+build.log:339:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/controller/AuthControl
+ler.java:[125,13] cannot 
+find symbol
+build.log:342:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/controller/AuthControl
+ler.java:[130,27] cannot 
+find symbol
+build.log:345:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/controller/AuthControl
+ler.java:[134,13] cannot 
+find symbol
+build.log:348:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/controller/AuthControl
+ler.java:[139,52] cannot 
+find symbol
+build.log:351:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/controller/ClubControl
+ler.java:[22,9] cannot 
+find symbol
+build.log:354:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/controller/EventContro
+ller.java:[34,9] cannot 
+find symbol
+build.log:357:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/controller/EventContro
+ller.java:[34,55] cannot 
+find symbol
+build.log:360:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/controller/EventContro
+ller.java:[35,18] cannot 
+find symbol
+build.log:363:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/controller/EventContro
+ller.java:[35,51] cannot 
+find symbol
+build.log:366:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/controller/EventContro
+ller.java:[36,18] cannot 
+find symbol
+build.log:369:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/controller/EventContro
+ller.java:[36,47] cannot 
+find symbol
+build.log:372:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/controller/EventContro
+ller.java:[36,76] cannot 
+find symbol
+build.log:375:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/controller/EventContro
+ller.java:[37,18] cannot 
+find symbol
+build.log:378:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/controller/EventContro
+ller.java:[37,48] cannot 
+find symbol
+build.log:381:[INFO] 100 
+errors 
+build.log:389:[ERROR] 
+Failed to execute goal org
+.apache.maven.plugins:mave
+n-compiler-plugin:3.13.0:c
+ompile (default-compile) 
+on project 
+campussphere-backend: 
+Compilation failure: 
+Compilation failure: 
+build.log:390:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/config/DataSeeder.java
+:[44,13] cannot find 
+symbol
+build.log:391:[ERROR]   
+symbol:   variable log
+build.log:392:[ERROR]   
+location: class com.campus
+sphere.config.DataSeeder
+build.log:393:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/config/DataSeeder.java
+:[48,9] cannot find symbol
+build.log:394:[ERROR]   
+symbol:   variable log
+build.log:395:[ERROR]   
+location: class com.campus
+sphere.config.DataSeeder
+build.log:396:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/config/DataSeeder.java
+:[54,46] cannot find 
+symbol
+build.log:397:[ERROR]   
+symbol:   method builder()
+build.log:398:[ERROR]   
+location: class com.campus
+sphere.entity.User
+build.log:399:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/config/DataSeeder.java
+:[58,46] cannot find 
+symbol
+build.log:400:[ERROR]   
+symbol:   method builder()
+build.log:401:[ERROR]   
+location: class com.campus
+sphere.entity.User
+build.log:402:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/config/DataSeeder.java
+:[82,46] cannot find 
+symbol
+build.log:403:[ERROR]   
+symbol:   method builder()
+build.log:404:[ERROR]   
+location: class com.campus
+sphere.entity.User
+build.log:405:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/config/DataSeeder.java
+:[86,47] cannot find 
+symbol
+build.log:406:[ERROR]   
+symbol:   method builder()
+build.log:407:[ERROR]   
+location: class com.campus
+sphere.entity.SilRecord
+build.log:408:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/config/DataSeeder.java
+:[87,30] cannot find 
+symbol
+build.log:409:[ERROR]   
+symbol:   method getId()
+build.log:410:[ERROR]   
+location: variable u of 
+type com.campussphere.enti
+ty.User
+build.log:411:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/config/DataSeeder.java
+:[91,9] cannot find symbol
+build.log:412:[ERROR]   
+symbol:   variable log
+build.log:413:[ERROR]   
+location: class com.campus
+sphere.config.DataSeeder
+build.log:414:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/config/DataSeeder.java
+:[108,47] cannot find 
+symbol
+build.log:415:[ERROR]   
+symbol:   method builder()
+build.log:416:[ERROR]   
+location: class com.campus
+sphere.entity.SilRecord
+build.log:417:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/config/DataSeeder.java
+:[109,34] cannot find 
+symbol
+build.log:418:[ERROR]   
+symbol:   method getId()
+build.log:419:[ERROR]   
+location: variable arjun 
+of type com.campussphere.e
+ntity.User
+build.log:420:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/config/DataSeeder.java
+:[115,9] cannot find 
+symbol
+build.log:421:[ERROR]   
+symbol:   variable log
+build.log:422:[ERROR]   
+location: class com.campus
+sphere.config.DataSeeder
+build.log:423:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/config/DataSeeder.java
+:[119,21] cannot find 
+symbol
+build.log:424:[ERROR]   
+symbol:   method builder()
+build.log:425:[ERROR]   
+location: class com.campus
+sphere.entity.Club
+build.log:426:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/config/DataSeeder.java
+:[120,21] cannot find 
+symbol
+build.log:427:[ERROR]   
+symbol:   method builder()
+build.log:428:[ERROR]   
+location: class com.campus
+sphere.entity.Club
+build.log:429:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/config/DataSeeder.java
+:[121,21] cannot find 
+symbol
+build.log:430:[ERROR]   
+symbol:   method builder()
+build.log:431:[ERROR]   
+location: class com.campus
+sphere.entity.Club
+build.log:432:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/config/DataSeeder.java
+:[122,21] cannot find 
+symbol
+build.log:433:[ERROR]   
+symbol:   method builder()
+build.log:434:[ERROR]   
+location: class com.campus
+sphere.entity.Club
+build.log:435:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/config/DataSeeder.java
+:[123,21] cannot find 
+symbol
+build.log:436:[ERROR]   
+symbol:   method builder()
+build.log:437:[ERROR]   
+location: class com.campus
+sphere.entity.Club
+build.log:438:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/config/DataSeeder.java
+:[124,21] cannot find 
+symbol
+build.log:439:[ERROR]   
+symbol:   method builder()
+build.log:440:[ERROR]   
+location: class com.campus
+sphere.entity.Club
+build.log:441:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/config/DataSeeder.java
+:[125,21] cannot find 
+symbol
+build.log:442:[ERROR]   
+symbol:   method builder()
+build.log:443:[ERROR]   
+location: class com.campus
+sphere.entity.Club
+build.log:444:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/config/DataSeeder.java
+:[126,21] cannot find 
+symbol
+build.log:445:[ERROR]   
+symbol:   method builder()
+build.log:446:[ERROR]   
+location: class com.campus
+sphere.entity.Club
+build.log:447:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/config/DataSeeder.java
+:[127,21] cannot find 
+symbol
+build.log:448:[ERROR]   
+symbol:   method builder()
+build.log:449:[ERROR]   
+location: class com.campus
+sphere.entity.Club
+build.log:450:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/config/DataSeeder.java
+:[129,9] cannot find 
+symbol
+build.log:451:[ERROR]   
+symbol:   variable log
+build.log:452:[ERROR]   
+location: class com.campus
+sphere.config.DataSeeder
+build.log:453:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/config/DataSeeder.java
+:[133,22] cannot find 
+symbol
+build.log:454:[ERROR]   
+symbol:   method builder()
+build.log:455:[ERROR]   
+location: class com.campus
+sphere.entity.Event
+build.log:456:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/config/DataSeeder.java
+:[134,22] cannot find 
+symbol
+build.log:457:[ERROR]   
+symbol:   method builder()
+build.log:458:[ERROR]   
+location: class com.campus
+sphere.entity.Event
+build.log:459:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/config/DataSeeder.java
+:[135,22] cannot find 
+symbol
+build.log:460:[ERROR]   
+symbol:   method builder()
+build.log:461:[ERROR]   
+location: class com.campus
+sphere.entity.Event
+build.log:462:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/config/DataSeeder.java
+:[136,22] cannot find 
+symbol
+build.log:463:[ERROR]   
+symbol:   method builder()
+build.log:464:[ERROR]   
+location: class com.campus
+sphere.entity.Event
+build.log:465:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/config/DataSeeder.java
+:[137,22] cannot find 
+symbol
+build.log:466:[ERROR]   
+symbol:   method builder()
+build.log:467:[ERROR]   
+location: class com.campus
+sphere.entity.Event
+build.log:468:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/config/DataSeeder.java
+:[138,22] cannot find 
+symbol
+build.log:469:[ERROR]   
+symbol:   method builder()
+build.log:470:[ERROR]   
+location: class com.campus
+sphere.entity.Event
+build.log:471:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/config/DataSeeder.java
+:[139,22] cannot find 
+symbol
+build.log:472:[ERROR]   
+symbol:   method builder()
+build.log:473:[ERROR]   
+location: class com.campus
+sphere.entity.Event
+build.log:474:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/config/DataSeeder.java
+:[140,22] cannot find 
+symbol
+build.log:475:[ERROR]   
+symbol:   method builder()
+build.log:476:[ERROR]   
+location: class com.campus
+sphere.entity.Event
+build.log:477:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/config/DataSeeder.java
+:[142,9] cannot find 
+symbol
+build.log:478:[ERROR]   
+symbol:   variable log
+build.log:479:[ERROR]   
+location: class com.campus
+sphere.config.DataSeeder
+build.log:480:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/config/DataSeeder.java
+:[146,29] cannot find 
+symbol
+build.log:481:[ERROR]   
+symbol:   method builder()
+build.log:482:[ERROR]   
+location: class com.campus
+sphere.entity.Notification
+build.log:483:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/config/DataSeeder.java
+:[147,29] cannot find 
+symbol
+build.log:484:[ERROR]   
+symbol:   method builder()
+build.log:485:[ERROR]   
+location: class com.campus
+sphere.entity.Notification
+build.log:486:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/config/DataSeeder.java
+:[148,29] cannot find 
+symbol
+build.log:487:[ERROR]   
+symbol:   method builder()
+build.log:488:[ERROR]   
+location: class com.campus
+sphere.entity.Notification
+build.log:489:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/config/DataSeeder.java
+:[149,29] cannot find 
+symbol
+build.log:490:[ERROR]   
+symbol:   method builder()
+build.log:491:[ERROR]   
+location: class com.campus
+sphere.entity.Notification
+build.log:492:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/config/DataSeeder.java
+:[150,29] cannot find 
+symbol
+build.log:493:[ERROR]   
+symbol:   method builder()
+build.log:494:[ERROR]   
+location: class com.campus
+sphere.entity.Notification
+build.log:495:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/config/DataSeeder.java
+:[152,9] cannot find 
+symbol
+build.log:496:[ERROR]   
+symbol:   variable log
+build.log:497:[ERROR]   
+location: class com.campus
+sphere.config.DataSeeder
+build.log:498:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/config/DataSeeder.java
+:[155,43] cannot find 
+symbol
+build.log:499:[ERROR]   
+symbol:   method builder()
+build.log:500:[ERROR]   
+location: class com.campus
+sphere.entity.SilConfig
+build.log:501:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/config/DataSeeder.java
+:[162,9] cannot find 
+symbol
+build.log:502:[ERROR]   
+symbol:   variable log
+build.log:503:[ERROR]   
+location: class com.campus
+sphere.config.DataSeeder
+build.log:504:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/config/DataSeeder.java
+:[164,9] cannot find 
+symbol
+build.log:505:[ERROR]   
+symbol:   variable log
+build.log:506:[ERROR]   
+location: class com.campus
+sphere.config.DataSeeder
+build.log:507:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/controller/AnalyticsCo
+ntroller.java:[35,9] 
+cannot find symbol
+build.log:508:[ERROR]   
+symbol:   variable log
+build.log:509:[ERROR]   
+location: class com.campus
+sphere.controller.Analytic
+sController
+build.log:510:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/controller/AnalyticsCo
+ntroller.java:[57,41] 
+cannot find symbol
+build.log:511:[ERROR]   
+symbol:   method 
+getDepartment()
+build.log:512:[ERROR]   
+location: variable s of 
+type com.campussphere.enti
+ty.User
+build.log:513:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/controller/AnalyticsCo
+ntroller.java:[64,53] 
+invalid method reference
+build.log:514:[ERROR]   
+cannot find symbol
+build.log:515:[ERROR]     
+symbol:   method getId()
+build.log:516:[ERROR]     
+location: class com.campus
+sphere.entity.User
+build.log:517:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/controller/AuthControl
+ler.java:[34,23] cannot 
+find symbol
+build.log:518:[ERROR]   
+symbol:   method builder()
+build.log:519:[ERROR]   
+location: class com.campus
+sphere.dto.UserDto
+build.log:520:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/controller/AuthControl
+ler.java:[35,25] cannot 
+find symbol
+build.log:521:[ERROR]   
+symbol:   method getId()
+build.log:522:[ERROR]   
+location: variable user 
+of type com.campussphere.e
+ntity.User
+build.log:523:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/controller/AuthControl
+ler.java:[36,27] cannot 
+find symbol
+build.log:524:[ERROR]   
+symbol:   method getName()
+build.log:525:[ERROR]   
+location: variable user 
+of type com.campussphere.e
+ntity.User
+build.log:526:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/controller/AuthControl
+ler.java:[37,28] cannot 
+find symbol
+build.log:527:[ERROR]   
+symbol:   method 
+getEmail()
+build.log:528:[ERROR]   
+location: variable user 
+of type com.campussphere.e
+ntity.User
+build.log:529:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/controller/AuthControl
+ler.java:[38,27] cannot 
+find symbol
+build.log:530:[ERROR]   
+symbol:   method getRole()
+build.log:531:[ERROR]   
+location: variable user 
+of type com.campussphere.e
+ntity.User
+build.log:532:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/controller/AuthControl
+ler.java:[39,33] cannot 
+find symbol
+build.log:533:[ERROR]   
+symbol:   method 
+getDepartment()
+build.log:534:[ERROR]   
+location: variable user 
+of type com.campussphere.e
+ntity.User
+build.log:535:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/controller/AuthControl
+ler.java:[40,29] cannot 
+find symbol
+build.log:536:[ERROR]   
+symbol:   method 
+getAvatar()
+build.log:537:[ERROR]   
+location: variable user 
+of type com.campussphere.e
+ntity.User
+build.log:538:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/controller/AuthControl
+ler.java:[47,9] cannot 
+find symbol
+build.log:539:[ERROR]   
+symbol:   variable log
+build.log:540:[ERROR]   
+location: class com.campus
+sphere.controller.AuthCont
+roller
+build.log:541:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/controller/AuthControl
+ler.java:[47,62] cannot 
+find symbol
+build.log:542:[ERROR]   
+symbol:   method 
+getEmail()
+build.log:543:[ERROR]   
+location: variable req of 
+type com.campussphere.dto.
+RegisterRequest
+build.log:544:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/controller/AuthControl
+ler.java:[48,16] cannot 
+find symbol
+build.log:545:[ERROR]   
+symbol:   method getName()
+build.log:546:[ERROR]   
+location: variable req of 
+type com.campussphere.dto.
+RegisterRequest
+build.log:547:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/controller/AuthControl
+ler.java:[48,41] cannot 
+find symbol
+build.log:548:[ERROR]   
+symbol:   method 
+getEmail()
+build.log:549:[ERROR]   
+location: variable req of 
+type com.campussphere.dto.
+RegisterRequest
+build.log:550:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/controller/AuthControl
+ler.java:[49,16] cannot 
+find symbol
+build.log:551:[ERROR]   
+symbol:   method 
+getPassword()
+build.log:552:[ERROR]   
+location: variable req of 
+type com.campussphere.dto.
+RegisterRequest
+build.log:553:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/controller/AuthControl
+ler.java:[49,45] cannot 
+find symbol
+build.log:554:[ERROR]   
+symbol:   method 
+getDepartment()
+build.log:555:[ERROR]   
+location: variable req of 
+type com.campussphere.dto.
+RegisterRequest
+build.log:556:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/controller/AuthControl
+ler.java:[50,13] cannot 
+find symbol
+build.log:557:[ERROR]   
+symbol:   variable log
+build.log:558:[ERROR]   
+location: class com.campus
+sphere.controller.AuthCont
+roller
+build.log:559:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/controller/AuthControl
+ler.java:[55,27] cannot 
+find symbol
+build.log:560:[ERROR]   
+symbol:   method 
+getEmail()
+build.log:561:[ERROR]   
+location: variable req of 
+type com.campussphere.dto.
+RegisterRequest
+build.log:562:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/controller/AuthControl
+ler.java:[58,13] cannot 
+find symbol
+build.log:563:[ERROR]   
+symbol:   variable log
+build.log:564:[ERROR]   
+location: class com.campus
+sphere.controller.AuthCont
+roller
+build.log:565:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/controller/AuthControl
+ler.java:[63,27] cannot 
+find symbol
+build.log:566:[ERROR]   
+symbol:   method getRole()
+build.log:567:[ERROR]   
+location: variable req of 
+type com.campussphere.dto.
+RegisterRequest
+build.log:568:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/controller/AuthControl
+ler.java:[63,53] cannot 
+find symbol
+build.log:569:[ERROR]   
+symbol:   method getRole()
+build.log:570:[ERROR]   
+location: variable req of 
+type com.campussphere.dto.
+RegisterRequest
+build.log:571:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/controller/AuthControl
+ler.java:[63,80] cannot 
+find symbol
+build.log:572:[ERROR]   
+symbol:   method getRole()
+build.log:573:[ERROR]   
+location: variable req of 
+type com.campussphere.dto.
+RegisterRequest
+build.log:574:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/controller/AuthControl
+ler.java:[65,25] cannot 
+find symbol
+build.log:575:[ERROR]   
+symbol:   method builder()
+build.log:576:[ERROR]   
+location: class com.campus
+sphere.entity.User
+build.log:577:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/controller/AuthControl
+ler.java:[66,26] cannot 
+find symbol
+build.log:578:[ERROR]   
+symbol:   method getName()
+build.log:579:[ERROR]   
+location: variable req of 
+type com.campussphere.dto.
+RegisterRequest
+build.log:580:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/controller/AuthControl
+ler.java:[68,53] cannot 
+find symbol
+build.log:581:[ERROR]   
+symbol:   method 
+getPassword()
+build.log:582:[ERROR]   
+location: variable req of 
+type com.campussphere.dto.
+RegisterRequest
+build.log:583:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/controller/AuthControl
+ler.java:[70,32] cannot 
+find symbol
+build.log:584:[ERROR]   
+symbol:   method 
+getDepartment()
+build.log:585:[ERROR]   
+location: variable req of 
+type com.campussphere.dto.
+RegisterRequest
+build.log:586:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/controller/AuthControl
+ler.java:[75,50] cannot 
+find symbol
+build.log:587:[ERROR]   
+symbol:   method getId()
+build.log:588:[ERROR]   
+location: variable user 
+of type com.campussphere.e
+ntity.User
+build.log:589:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/controller/AuthControl
+ler.java:[75,64] cannot 
+find symbol
+build.log:590:[ERROR]   
+symbol:   method getRole()
+build.log:591:[ERROR]   
+location: variable user 
+of type com.campussphere.e
+ntity.User
+build.log:592:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/controller/AuthControl
+ler.java:[77,9] cannot 
+find symbol
+build.log:593:[ERROR]   
+symbol:   variable log
+build.log:594:[ERROR]   
+location: class com.campus
+sphere.controller.AuthCont
+roller
+build.log:595:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/controller/AuthControl
+ler.java:[77,61] cannot 
+find symbol
+build.log:596:[ERROR]   
+symbol:   method getId()
+build.log:597:[ERROR]   
+location: variable user 
+of type com.campussphere.e
+ntity.User
+build.log:598:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/controller/AuthControl
+ler.java:[80,35] cannot 
+find symbol
+build.log:599:[ERROR]   
+symbol:   method builder()
+build.log:600:[ERROR]   
+location: class com.campus
+sphere.dto.AuthResponse
+build.log:601:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/controller/AuthControl
+ler.java:[90,16] cannot 
+find symbol
+build.log:602:[ERROR]   
+symbol:   method 
+getEmail()
+build.log:603:[ERROR]   
+location: variable req of 
+type com.campussphere.dto.
+LoginRequest
+build.log:604:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/controller/AuthControl
+ler.java:[90,42] cannot 
+find symbol
+build.log:605:[ERROR]   
+symbol:   method 
+getPassword()
+build.log:606:[ERROR]   
+location: variable req of 
+type com.campussphere.dto.
+LoginRequest
+build.log:607:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/controller/AuthControl
+ler.java:[91,13] cannot 
+find symbol
+build.log:608:[ERROR]   
+symbol:   variable log
+build.log:609:[ERROR]   
+location: class com.campus
+sphere.controller.AuthCont
+roller
+build.log:610:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/controller/AuthControl
+ler.java:[96,27] cannot 
+find symbol
+build.log:611:[ERROR]   
+symbol:   method 
+getEmail()
+build.log:612:[ERROR]   
+location: variable req of 
+type com.campussphere.dto.
+LoginRequest
+build.log:613:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/controller/AuthControl
+ler.java:[100,13] cannot 
+find symbol
+build.log:614:[ERROR]   
+symbol:   variable log
+build.log:615:[ERROR]   
+location: class com.campus
+sphere.controller.AuthCont
+roller
+build.log:616:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/controller/AuthControl
+ler.java:[105,41] cannot 
+find symbol
+build.log:617:[ERROR]   
+symbol:   method 
+getPassword()
+build.log:618:[ERROR]   
+location: variable req of 
+type com.campussphere.dto.
+LoginRequest
+build.log:619:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/controller/AuthControl
+ler.java:[105,61] cannot 
+find symbol
+build.log:620:[ERROR]   
+symbol:   method 
+getPassword()
+build.log:621:[ERROR]   
+location: variable user 
+of type com.campussphere.e
+ntity.User
+build.log:622:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/controller/AuthControl
+ler.java:[106,13] cannot 
+find symbol
+build.log:623:[ERROR]   
+symbol:   variable log
+build.log:624:[ERROR]   
+location: class com.campus
+sphere.controller.AuthCont
+roller
+build.log:625:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/controller/AuthControl
+ler.java:[106,77] cannot 
+find symbol
+build.log:626:[ERROR]   
+symbol:   method getId()
+build.log:627:[ERROR]   
+location: variable user 
+of type com.campussphere.e
+ntity.User
+build.log:628:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/controller/AuthControl
+ler.java:[111,50] cannot 
+find symbol
+build.log:629:[ERROR]   
+symbol:   method getId()
+build.log:630:[ERROR]   
+location: variable user 
+of type com.campussphere.e
+ntity.User
+build.log:631:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/controller/AuthControl
+ler.java:[111,64] cannot 
+find symbol
+build.log:632:[ERROR]   
+symbol:   method getRole()
+build.log:633:[ERROR]   
+location: variable user 
+of type com.campussphere.e
+ntity.User
+build.log:634:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/controller/AuthControl
+ler.java:[112,9] cannot 
+find symbol
+build.log:635:[ERROR]   
+symbol:   variable log
+build.log:636:[ERROR]   
+location: class com.campus
+sphere.controller.AuthCont
+roller
+build.log:637:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/controller/AuthControl
+ler.java:[112,54] cannot 
+find symbol
+build.log:638:[ERROR]   
+symbol:   method getId()
+build.log:639:[ERROR]   
+location: variable user 
+of type com.campussphere.e
+ntity.User
+build.log:640:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/controller/AuthControl
+ler.java:[114,46] cannot 
+find symbol
+build.log:641:[ERROR]   
+symbol:   method builder()
+build.log:642:[ERROR]   
+location: class com.campus
+sphere.dto.AuthResponse
+build.log:643:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/controller/AuthControl
+ler.java:[124,16] cannot 
+find symbol
+build.log:644:[ERROR]   
+symbol:   method 
+getEmail()
+build.log:645:[ERROR]   
+location: variable req of 
+type com.campussphere.dto.
+ResetPasswordRequest
+build.log:646:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/controller/AuthControl
+ler.java:[124,42] cannot 
+find symbol
+build.log:647:[ERROR]   
+symbol:   method 
+getNewPassword()
+build.log:648:[ERROR]   
+location: variable req of 
+type com.campussphere.dto.
+ResetPasswordRequest
+build.log:649:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/controller/AuthControl
+ler.java:[125,13] cannot 
+find symbol
+build.log:650:[ERROR]   
+symbol:   variable log
+build.log:651:[ERROR]   
+location: class com.campus
+sphere.controller.AuthCont
+roller
+build.log:652:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/controller/AuthControl
+ler.java:[130,27] cannot 
+find symbol
+build.log:653:[ERROR]   
+symbol:   method 
+getEmail()
+build.log:654:[ERROR]   
+location: variable req of 
+type com.campussphere.dto.
+ResetPasswordRequest
+build.log:655:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/controller/AuthControl
+ler.java:[134,13] cannot 
+find symbol
+build.log:656:[ERROR]   
+symbol:   variable log
+build.log:657:[ERROR]   
+location: class com.campus
+sphere.controller.AuthCont
+roller
+build.log:658:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/controller/AuthControl
+ler.java:[139,52] cannot 
+find symbol
+build.log:659:[ERROR]   
+symbol:   method 
+getNewPassword()
+build.log:660:[ERROR]   
+location: variable req of 
+type com.campussphere.dto.
+ResetPasswordRequest
+build.log:661:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/controller/ClubControl
+ler.java:[22,9] cannot 
+find symbol
+build.log:662:[ERROR]   
+symbol:   variable log
+build.log:663:[ERROR]   
+location: class com.campus
+sphere.controller.ClubCont
+roller
+build.log:664:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/controller/EventContro
+ller.java:[34,9] cannot 
+find symbol
+build.log:665:[ERROR]   
+symbol:   variable log
+build.log:666:[ERROR]   
+location: class com.campus
+sphere.controller.EventCon
+troller
+build.log:667:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/controller/EventContro
+ller.java:[34,55] cannot 
+find symbol
+build.log:668:[ERROR]   
+symbol:   method 
+getTitle()
+build.log:669:[ERROR]   
+location: variable event 
+of type com.campussphere.e
+ntity.Event
+build.log:670:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/controller/EventContro
+ller.java:[35,18] cannot 
+find symbol
+build.log:671:[ERROR]   
+symbol:   method 
+getParticipants()
+build.log:672:[ERROR]   
+location: variable event 
+of type com.campussphere.e
+ntity.Event
+build.log:673:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/controller/EventContro
+ller.java:[35,51] cannot 
+find symbol
+build.log:674:[ERROR]   
+symbol:   method 
+setParticipants(int)
+build.log:675:[ERROR]   
+location: variable event 
+of type com.campussphere.e
+ntity.Event
+build.log:676:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/controller/EventContro
+ller.java:[36,18] cannot 
+find symbol
+build.log:677:[ERROR]   
+symbol:   method 
+getStatus()
+build.log:678:[ERROR]   
+location: variable event 
+of type com.campussphere.e
+ntity.Event
+build.log:679:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/controller/EventContro
+ller.java:[36,47] cannot 
+find symbol
+build.log:680:[ERROR]   
+symbol:   method 
+getStatus()
+build.log:681:[ERROR]   
+location: variable event 
+of type com.campussphere.e
+ntity.Event
+build.log:682:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/controller/EventContro
+ller.java:[36,76] cannot 
+find symbol
+build.log:683:[ERROR]   
+symbol:   method setStatus
+(java.lang.String)
+build.log:684:[ERROR]   
+location: variable event 
+of type com.campussphere.e
+ntity.Event
+build.log:685:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/controller/EventContro
+ller.java:[37,18] cannot 
+find symbol
+build.log:686:[ERROR]   
+symbol:   method 
+getSilPoints()
+build.log:687:[ERROR]   
+location: variable event 
+of type com.campussphere.e
+ntity.Event
+build.log:688:[ERROR] 
+/C:/FSAD PROJECT/backend/s
+rc/main/java/com/campussph
+ere/controller/EventContro
+ller.java:[37,48] cannot 
+find symbol
+build.log:689:[ERROR]   
+symbol:   method 
+setSilPoints(int)
+build.log:690:[ERROR]   
+location: variable event 
+of type com.campussphere.e
+ntity.Event
+build.log:691:[ERROR] -> 
+[Help 1]
+build.log:692:[ERROR] 
+build.log:693:[ERROR] To 
+see the full stack trace 
+of the errors, re-run 
+Maven with the -e switch.
+build.log:694:[ERROR] 
+Re-run Maven using the -X 
+switch to enable full 
+debug logging.
+build.log:695:[ERROR] 
+build.log:696:[ERROR] For 
+more information about 
+the errors and possible 
+solutions, please read 
+the following articles:
+build.log:697:[ERROR] 
+[Help 1] http://cwiki.apac
+he.org/confluence/display/
+MAVEN/MojoFailureException
+
+

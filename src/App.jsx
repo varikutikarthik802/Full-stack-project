@@ -1,6 +1,7 @@
 import { BrowserRouter as Router, Routes, Route, Navigate } from 'react-router-dom';
 import { useAuth } from './context/AuthContext';
 import Navbar from './components/Navbar';
+import Sidebar from './components/Sidebar';
 import LandingPage from './pages/LandingPage';
 import Login from './pages/Login';
 import Register from './pages/Register';
@@ -20,11 +21,15 @@ function ProtectedRoute({ children, role }) {
 }
 
 function DashboardLayout({ children }) {
-    const { dark } = useAuth() || {};
     return (
-        <div className="min-h-screen bg-gray-50 dark:bg-slate-900 transition-colors duration-300">
-            <Navbar />
-            <main className="pt-16">{children}</main>
+        <div className="min-h-screen bg-gray-50 dark:bg-slate-900 transition-colors duration-500 overflow-x-hidden">
+            <Sidebar />
+            <div className="lg:pl-72 flex flex-col min-h-screen">
+                <Navbar />
+                <main className="flex-1 p-4 sm:p-8 pt-24 max-w-full">
+                    {children}
+                </main>
+            </div>
         </div>
     );
 }
